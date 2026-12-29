@@ -4,7 +4,7 @@
 
 A web app for scheduling posts to X and LinkedIn, built to avoid posting twice. If a platform gives an unclear answer, the post waits for you to check instead of being sent again.
 
-**US$2,950 (about), AU$4,500, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$4,500 (about US$2,950), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u14) | [Demo video](https://keepingupwiththejsons.online/videos/Social_Media_Scheduler_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U14_Proof_of_Testing.pdf)
 

@@ -4,7 +4,7 @@
 
 Helps Amazon sellers judge whether a product is worth selling. A Chrome extension shows fees, net profit, margin, ROI and break-even price, worked out by an API you run yourself.
 
-**US$2,300 (about), AU$3,500, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$3,500 (about US$2,300), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u04) | [Demo video](https://keepingupwiththejsons.online/videos/Amazon_Product_Analysis_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U04_Proof_of_Testing.pdf)
 

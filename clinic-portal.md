@@ -4,7 +4,7 @@
 
 A web portal small clinics can run themselves, for patients, staff, appointments and intake forms. Patient details and intake PDFs are stored encrypted, and sensitive actions go into an audit log.
 
-**US$4,500 (about), AU$6,900, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$6,900 (about US$4,500), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u07) | [Demo video](https://keepingupwiththejsons.online/videos/Clinic_Portal_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U07_Proof_of_Testing.pdf)
 

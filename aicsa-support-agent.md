@@ -4,7 +4,7 @@
 
 A support chat widget that answers customers from a business's own help documents, and hands over to a person when it isn't sure. You run it on your own server, for one business or many.
 
-**US$3,850 (about), AU$5,900, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$5,900 (about US$3,850), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u03) | [Demo video](https://keepingupwiththejsons.online/videos/AICSA_Support_Agent_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U03_Proof_of_Testing.pdf)
 

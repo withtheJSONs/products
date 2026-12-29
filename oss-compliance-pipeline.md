@@ -4,7 +4,7 @@
 
 Checks the open-source packages a software project uses. One run lists them, checks licences against your policy, looks up known vulnerabilities and tells you which version fixes them.
 
-**US$2,300 (about), AU$3,500, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$3,500 (about US$2,300), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u11) | [Demo video](https://keepingupwiththejsons.online/videos/OSS_Compliance_Pipeline_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U11_Proof_of_Testing.pdf)
 

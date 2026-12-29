@@ -4,7 +4,7 @@
 
 A small API service that turns PDFs into clean Markdown. It keeps headings, lists and ruled tables, and reads scanned pages with OCR.
 
-**US$1,650 (about), AU$2,500, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$2,500 (about US$1,650), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u12) | [Demo video](https://keepingupwiththejsons.online/videos/PDF_to_Markdown_Converter_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U12_Proof_of_Testing.pdf)
 

@@ -4,7 +4,7 @@
 
 When a subscription payment fails, someone has to chase it. This back-end service opens a case for each unpaid invoice, sends timed reminders and gives the customer a secure link to update their payment details.
 
-**US$2,950 (about), AU$4,500, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$4,500 (about US$2,950), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u05) | [Demo video](https://keepingupwiththejsons.online/videos/B2B_Dunning_Engine_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U05_Proof_of_Testing.pdf)
 

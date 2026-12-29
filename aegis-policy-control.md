@@ -4,7 +4,7 @@
 
 AI agents can send emails, run code and call APIs. Aegis is a service you run yourself that sits in front of those actions. The agent asks first, and Aegis answers allow, deny or hold for a person to approve, then records the decision.
 
-**US$3,850 (about), AU$5,900, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$5,900 (about US$3,850), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u01) | [Demo video](https://keepingupwiththejsons.online/videos/Aegis_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U01_Proof_of_Testing.pdf)
 

@@ -4,7 +4,7 @@
 
 A calm focus timer that runs in the browser, installs like an app and works offline. There's no server and no account, and everything stays on the user's own device.
 
-**US$600 (about), AU$900, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$900 (about US$600), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u09) | [Demo video](https://keepingupwiththejsons.online/videos/Pomodoro_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U09_Proof_of_Testing.pdf)
 

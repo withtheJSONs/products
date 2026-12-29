@@ -4,7 +4,7 @@
 
 Hosted form tools often charge by usage and keep your data on their servers. DFB is a form builder you run yourself: your forms, your database, your webhook.
 
-**US$2,550 (about), AU$3,900, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$3,900 (about US$2,550), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u06) | [Demo video](https://keepingupwiththejsons.online/videos/DFB_Form_Builder_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U06_Proof_of_Testing.pdf)
 

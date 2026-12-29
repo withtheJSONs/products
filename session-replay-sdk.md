@@ -4,7 +4,7 @@
 
 See how visitors use a website without collecting what they type. Text and form values are masked in the visitor's browser before anything is sent, and the recordings stay on your own server.
 
-**US$2,550 (about), AU$3,900, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$3,900 (about US$2,550), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u13) | [Demo video](https://keepingupwiththejsons.online/videos/Session_Replay_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U13_Proof_of_Testing.pdf)
 

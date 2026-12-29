@@ -4,7 +4,7 @@
 
 Most AI apps need the same foundation before the first real feature: accounts, AI chat and paid plans. This starter has them working together, so you can build your own product on top.
 
-**US$1,900 (about), AU$2,900, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$2,900 (about US$1,900), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u02) | [Demo video](https://keepingupwiththejsons.online/videos/AI_Boilerplate_Starter_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U02_Proof_of_Testing.pdf)
 

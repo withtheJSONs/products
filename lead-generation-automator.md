@@ -4,7 +4,7 @@
 
 An outbound email app you run yourself. Import your leads, write a multi-step sequence, and it personalises each email, sends it on schedule and tracks what happened.
 
-**US$3,200 (about), AU$4,900, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$4,900 (about US$3,200), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u08) | [Demo video](https://keepingupwiththejsons.online/videos/Lead_Generation_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U08_Proof_of_Testing.pdf)
 

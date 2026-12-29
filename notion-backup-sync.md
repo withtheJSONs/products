@@ -4,7 +4,7 @@
 
 Makes a backup of a Notion workspace that you can check. It saves the pages and databases it's been given access to, lists what was included, and packs it into a zip with a checksum.
 
-**US$1,250 (about), AU$1,900, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$1,900 (about US$1,250), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u10) | [Demo video](https://keepingupwiththejsons.online/videos/Notion_Backup_Sync_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U10_Proof_of_Testing.pdf)
 

@@ -4,7 +4,7 @@
 
 Posts a clear alert to a Discord channel when something happens in Stripe, such as a payment, a failed charge or a new subscription. Each event is saved before it's sent, and the bot checks with Stripe for any it missed.
 
-**US$1,000 (about), AU$1,500, or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
+**AU$1,500 (about US$1,000), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
 [Product page](https://keepingupwiththejsons.online/u15) | [Demo video](https://keepingupwiththejsons.online/videos/Stripe_Discord_Alert_Bot_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U15_Proof_of_Testing.pdf)
 
