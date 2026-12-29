@@ -12,7 +12,7 @@ Every product has its own page here, with its demo video, test report, price and
 | [AI Boilerplate Starter](ai-boilerplate-starter.md) | Next.js AI app foundation with sign-up, AI chat and Stripe plans | 87 of 87 | AU$2,900 |
 | [AICSA Support Agent](aicsa-support-agent.md) | Support chat that answers from a business's documents and hands over to a person | 74 of 74 | AU$5,900 |
 | [Amazon Product Analysis](amazon-product-analysis.md) | Chrome extension and API that work out Amazon seller profit | 27 of 27 | AU$3,500 |
-| [B2B Dunning Engine](b2b-dunning-engine.md) | Sends reminders and secure update links when a payment fails | 44 of 44 | AU$4,500 |
+| [B2B Dunning Engine](b2b-dunning-engine.md) | Sends reminders and secure update links when a payment fails | 44 passed, 1 skipped | AU$4,500 |
 | [DFB Form Builder](dfb-form-builder.md) | Form builder you run on your own server | 47 of 47 | AU$3,900 |
 | [Clinic Portal](clinic-portal.md) | Portal for small clinics: patients, staff, appointments and encrypted intake forms | 47 of 47 | AU$6,900 |
 | [Lead Generation Automator](lead-generation-automator.md) | Outbound email app with sequences and tracking | 37 of 37 | AU$4,900 |

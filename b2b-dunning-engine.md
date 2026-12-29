@@ -22,7 +22,7 @@ Built with Python 3.12, FastAPI, PostgreSQL and Redis.
 ## Proof you can check before you pay
 
 - Demo video (1 min 58 sec) recorded from the exact zip you'd receive
-- 44 of 44 automated tests passed
+- 44 automated tests passed, 0 failed, 1 skipped
 - 24 of 24 recorded steps passed
 - 12 screenshots and a full test report
 - The zip's fingerprint is in the corner of every video frame, so you can confirm you got the same files
