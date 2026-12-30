@@ -6,7 +6,7 @@ Checks the open-source packages a software project uses. One run lists them, che
 
 **AU$3,500 (about US$2,300), or make an offer.** Sold once, to one buyer, with the full source code and a signed sale agreement.
 
-[Product page](https://keepingupwiththejsons.online/u11) | [Demo video](https://keepingupwiththejsons.online/videos/OSS_Compliance_Pipeline_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U11_Proof_of_Testing.pdf)
+[Product page](https://keepingupwiththejsons.online/oss-compliance-pipeline) | [Demo video](https://keepingupwiththejsons.online/videos/OSS_Compliance_Pipeline_Demo.mp4) | [Test report](https://keepingupwiththejsons.online/proofs/U11_Proof_of_Testing.pdf) | [Spec sheet](https://keepingupwiththejsons.online/docs/oss-compliance-pipeline-spec-sheet.pdf) | [Sale agreement terms](https://keepingupwiththejsons.online/docs/oss-compliance-pipeline-sale-agreement-terms.pdf)
 
 ## What you get
 
@@ -35,9 +35,15 @@ Licences are only known for npm, so Python, Go and Rust packages are flagged for
 
 This is new software with no customers or revenue yet. You're buying the finished code.
 
-## How buying works
+## How the sale works
 
-We agree on a price and both sign the sale agreement. You pay by bank transfer, and I send the code once the payment clears.
+1. **Check it before you pay.** Watch the demo video and read the [spec sheet](https://keepingupwiththejsons.online/docs/oss-compliance-pipeline-spec-sheet.pdf), [test report](https://keepingupwiththejsons.online/oss-compliance-pipeline/report) and [sale agreement terms](https://keepingupwiththejsons.online/docs/oss-compliance-pipeline-sale-agreement-terms.pdf). The code itself is never sent before payment.
+2. **We both sign.** I fill in the sale agreement with your details and the price. It lists exactly what the product does, what it doesn't do and the fingerprint of your zip.
+3. **You pay once.** One bank transfer, straight to me. No escrow, no middleman and no recurring fees.
+4. **You get the files.** Once your payment clears, I send the exact tested zip with the full source code, setup scripts and documentation.
+5. **You check it.** You have 10 business days. If a feature the agreement guarantees is missing or doesn't work, tell me, and I have 14 business days to put it right. If I can't, you can have your money back. Changing your mind isn't a reason for a refund.
+
+This is a short summary. The signed sale agreement is what counts, and nothing here takes away rights the law says can't be taken away.
 
 ## Ask about it or make an offer
 

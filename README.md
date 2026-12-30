@@ -26,6 +26,16 @@ Every product has its own page here, with its demo video, test report, price and
 
 Prices are in Australian dollars and open to offers. Each product page shows the approximate US price too.
 
+## How the sale works
+
+1. **Check it before you pay.** Each product page has the demo video, spec sheet, test report and sale agreement terms. The code itself is never sent before payment.
+2. **We both sign.** I fill in the sale agreement with your details and the price. It lists exactly what the product does, what it doesn't do and the fingerprint of your zip.
+3. **You pay once.** One bank transfer, straight to me. No escrow, no middleman and no recurring fees.
+4. **You get the files.** Once your payment clears, I send the exact tested zip with the full source code, setup scripts and documentation.
+5. **You check it.** You have 10 business days. If a feature the agreement guarantees is missing or doesn't work, tell me, and I have 14 business days to put it right. If I can't, you can have your money back. Changing your mind isn't a reason for a refund.
+
+This is a short summary. The signed sale agreement is what counts, and nothing here takes away rights the law says can't be taken away.
+
 ## Ask about one or make an offer
 
 - [Open an issue here](https://github.com/withtheJSONs/products/issues/new) (public)
